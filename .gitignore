@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+# cache hasil scraping per-chunk (bisa dibuat ulang)
+data/raw/harga/cache/
+# database SQLite (dibuat ulang dengan `python etl/run_pipeline.py`)
+data/warehouse/*.db
+data/processed/mart_harga_pangan.csv
+.DS_Store
